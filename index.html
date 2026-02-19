@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javascript Dasar</title>
+  </head>
+  <body>
+
+    <!-- SOAL NO 1 -->
+    <h3>Soal No. 1 Menggabungkan string</h3>
+    <script>
+      let word = "JavaScript";
+      let second = "is";
+      let third = "awesome";
+      let fourth = "and";
+      let fifth = "I";
+      let sixth = "love";
+      let seventh = "it!";
+      let sentence =
+        word +
+        " " +
+        second +
+        " " +
+        third +
+        " " +
+        fourth +
+        " " +
+        fifth +
+        " " +
+        sixth +
+        " " +
+        seventh;
+      document.write(sentence);
+    </script>
+    <!-- AKHIR SOAL NO 1 -->
+
+    <!-- SOAL NO 2 -->
+    <h3>soal no 2 IF Else</h3>
+    <p id="hasil"></p>
+    <script>
+      let nilaiSiswa = 90;
+      let predikat;
+      let statusKelulusan;
+
+      if (nilaiSiswa >= 90) {
+        predikat = "A";
+        statusKelulusan = "Sangat Memuaskan";
+      } else if (nilaiSiswa >= 80) {
+        predikat = "B";
+        statusKelulusan = "Memuaskan";
+      } else if (nilaiSiswa >= 70) {
+        predikat = "C";
+        statusKelulusan = "Cukup/Batas Lulus";
+      } else if (nilaiSiswa >= 65) {
+        predikat = "D";
+        statusKelulusan = "Remedial";
+      } else {
+        predikat = "E";
+        statusKelulusan = "Tidak Lulus";
+      }
+
+      document.getElementById("hasil").innerHTML =
+        "Nilai: " +
+        nilaiSiswa +
+        "<br>" +
+        "Predikat: " +
+        predikat +
+        "<br>" +
+        "Keterangan: " +
+        statusKelulusan;
+    </script>
+    <!-- AKHIR SOAL NO 2 -->
+
+    <!-- SOAL NO 3 -->
+    <h3>Soal no 3 Switch Case</h3>
+        <p id="hasil"></p>
+        <script>
+            let pilihanMenu = prompt(
+            `=== MENU IVR ===
+            Tekan:
+            1 - Layanan Pelanggan
+            2 - Informasi Saldo
+            3 - Teknisi
+            0 - Kembali ke Menu Utama`
+            );
+            let respon;
+
+            switch (pilihanMenu) {
+                case "1":
+                    respon = "Menghubungkan ke Layanan Pelanggan...";
+                    break;
+                case "2":
+                    respon = "Informasi Saldo dan Tagihan...";
+                    break;
+                case "3":
+                    respon = "Berbicara dengan Teknisi...";
+                    break;
+                case "0":
+                    respon = "Kembali ke Menu Utama...";
+                    break;
+                default:
+                    respon = "Pilihan tidak tersedia, silakan coba lagi.";
+            }
+            document.getElementById("hasil").innerHTML = `
+                Anda menekan: ${pilihanMenu} <br><br>
+                Respon Sistem: <b>${respon}</b>`;
+        </script> 
+    <!-- AKHIR SOAL NO 3 -->
+     
+    <!-- SOAL NO 4 -->
+    <h3>Soal no 4 Array</h3>
+    <script>
+        let rakBuku = ["Harry Potter", "Laskar Pelangi", "Filosofi Teras", "Bumi Manusia"];
+//1. Akses Data: Tampilkan judul buku kedua (Laskar Pelangi) dari array tersebut ke konsol.
+        console.log("Buku kedua adalah: " + rakBuku[1]);
+//2. Tambah Data: Tambahkan satu judul buku baru, yaitu "Dilan 1990", ke urutan paling terakhir di dalam array.
+        rakBuku.push("Dilan 1990");
+        console.log("Judul buku baru:", rakBuku);
+//3. Cek Panjang: Tampilkan jumlah total buku yang ada di dalam rakBuku sekarang.
+        console.log("Jumlah total buku:", rakBuku.length);
+    </script>
+    <!-- AKHIR SOAL NO 4 -->
+  </body>
+</html>
